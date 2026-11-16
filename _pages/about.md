@@ -151,6 +151,18 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Future Science Prize Week 2026</div><a href="images/future-science-prize-week-2026.jpg"><img src="images/future-science-prize-week-2026.jpg" alt="Future Science Prize Week 2026: a photo at the venue, Shunyu Yao's keynote, and the computer science panel" width="100%" loading="lazy"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+🇭🇰 *2026.11.07* · **[Future Science Prize Week 2026 — Science Symposium II](https://www.futureprize-hk.org/en/2026sciencesymposium-ii)**, Hong Kong Science Museum
+
+**Attendee · Computer Science Session on Artificial Intelligence**
+
+- Attended Shunyu Yao's keynote on the evolution of AI for science, from specialized tools to agents that build their own tools.
+- Chaired by Ya-Qin Zhang, the session also featured Fan-Gang Zeng on brain–computer interfaces, Shaoqing Ren on physical AI, and Yanyan Lan on AI for drug discovery.
+</div>
+</div>
+
 # 💻 Internships
 - *2026.08 – Present* · **Research Intern**, [Sangfor Research Institute](https://www.sangfor.com/about-us/company-profile) (**X-STAR Top Talent Program**)
 - *2026.04 – 2026.08* · **Data Scientist (Agent)**, [Ericsson](https://www.ericsson.com/en) · **Excellent Intern Award**
