@@ -26,6 +26,7 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 📄 [Curriculum Vitae](./assets/CV_Bairui_Zhang.pdf) · [Transcript](./assets/Transcript_WES 4.0scale.pdf)
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Thrilled to have **WFCLLM accepted to AAAI 2027** (13.2% acceptance rate)!
 - *2026.10*: &nbsp;🇭🇺 Attended **EMNLP 2026 in Budapest** with **three Main Conference papers**, including two **Oral presentations**: my first-author paper **TokenCliff** and **From Global to Regional Coverage**.
 - *2026.10*: &nbsp;📝 One first-author paper submitted to **NAACL**.
 - *2026.09*: &nbsp;📝 One first-author paper submitted to **ICLR**.
@@ -46,19 +47,23 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 
 [Full publication list on Google Scholar](https://scholar.google.com/citations?hl=en&user=NVV0oCAAAAAJ)
 
-1. [**TokenCliff: Benchmarking Output-Token Budget Sensitivity in Multi-Turn LLM Agents**](https://aclanthology.org/2026.emnlp-main.410/)<br>
+1. **WFCLLM: Learning Where and How to Embed Semantic Watermarks in LLM-Generated Code**<br>
+   Defan Xue, JiaBao Yang, **Bairui Zhang**, Guangyu Hu, Qixiang Yin, Song Xiao<br>
+   *AAAI 2027 Main Technical Track.* **Accepted.**
+
+2. [**TokenCliff: Benchmarking Output-Token Budget Sensitivity in Multi-Turn LLM Agents**](https://aclanthology.org/2026.emnlp-main.410/)<br>
    **Bairui Zhang**, Weixuan Liu, Defan Xue, Yongqi Zhang<br>
    *EMNLP 2026 Main Conference (Oral).* **First author.**
 
-2. [**From Global to Regional Coverage: Hyperspherical Prototype Discovery for Storage-Efficient Multimodal Retrieval**](https://aclanthology.org/2026.emnlp-main.1541/)<br>
+3. [**From Global to Regional Coverage: Hyperspherical Prototype Discovery for Storage-Efficient Multimodal Retrieval**](https://aclanthology.org/2026.emnlp-main.1541/)<br>
    Xing Mu, Xiaotian Lin, Zhangyang Peng, **Bairui Zhang**, Yuyu Luo<br>
    *EMNLP 2026 Main Conference (Oral).*
 
-3. [**Beyond Survival: Evaluating LLMs in Social Deduction Games with Human-Aligned Strategies**](https://aclanthology.org/2026.emnlp-main.2208/)<br>
+4. [**Beyond Survival: Evaluating LLMs in Social Deduction Games with Human-Aligned Strategies**](https://aclanthology.org/2026.emnlp-main.2208/)<br>
    Zirui Song, Yuan Huang, Junchang Liu, Haozhe Luo, Chenxi Wang, Lang Gao, Zixiang Xu, **Bairui Zhang**, Mingfei Han, Xiaojun Chang, Xiuying Chen<br>
    *EMNLP 2026 Main Conference.*
 
-4. [**Artificial Intelligence in Pancreatic Image Analysis: A Review**](https://doi.org/10.3390/s24144749)<br>
+5. [**Artificial Intelligence in Pancreatic Image Analysis: A Review**](https://doi.org/10.3390/s24144749)<br>
    Weixuan Liu, **Bairui Zhang**, Tao Liu, Juntao Jiang, Yong Liu<br>
    *Sensors*, 24(14):4749, 2024.
 
