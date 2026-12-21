@@ -19,7 +19,7 @@ redirect_from:
 
 Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil student in Data Science and Analytics Trust at [The Hong Kong University of Science and Technology, Guangzhou](https://www.hkust-gz.edu.cn/) (GPA: 4.13/4.3), supervised by [Prof. Yongqi Zhang](https://yzhangee.github.io/) and [Prof. Sihong Xie](https://sihongxie.github.io/). Prior to this, I obtained a B.Eng. in Computer Science from [Northeastern University](http://www.neu.edu.cn/) (NEU), graduating in the **top 2.6%** of my major.
 
-**Research Interests:** My research focuses on multimodal agentic reasoning, vision-language-action models, and their practical applications in domains such as daily life and medicine. I am actively seeking research collaboration opportunities in both academia and industry.
+**Research Interests:** My research focuses on Agentic AI, Embodied Agent, and their practical applications in domains such as safety, finance, medical. I am actively seeking research collaboration opportunities in both academia and industry.
 
 📧 Contact: [barryzbr12@gmail.com](mailto:barryzbr12@gmail.com) · [barry.zhang@connect.hkust-gz.edu.cn](mailto:barry.zhang@connect.hkust-gz.edu.cn)
 
