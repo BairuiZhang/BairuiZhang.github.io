@@ -70,7 +70,27 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 # 🤖 Featured Project
 {: #towergo-project }
 
-{% include towergo.html %}
+<div class="paper-box">
+<div class="paper-box-image">
+<a href="/towergo.html" target="_self">
+<span class="badge">RBM 2026</span>
+<img src="assets/towergo/cover.jpg" alt="TowerGo robot delivering lunch to a desk" width="100%">
+</a>
+</div>
+<div class="paper-box-text" markdown="1">
+
+*2026* · **[TowerGo](./towergo.html){:target="_self"}** · HKUST(GZ)
+
+**Humanoid Robot Delivery**
+
+- Our robot delivers lunch from a second-floor pickup point to a sixth-floor desk.
+- I built the web interface and task planner that turns spoken orders into delivery steps.
+- TowerGo won a poster award for **entrepreneurial potential**.
+
+[View project details and demos →](./towergo.html){:target="_self"}
+
+</div>
+</div>
 
 # 🎖 Honors and Awards
 - *2025–2027* · **Postgraduate Studentship** (¥240,000), HKUST(GZ)

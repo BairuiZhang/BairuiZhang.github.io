@@ -46,14 +46,13 @@
   video { aspect-ratio: 16 / 9; background: #111; }
   button { background: none; border: none; border-bottom: 2px solid transparent; cursor: pointer; padding: 10px 0; margin-right: 10px; font: 600 13px system-ui; color: #526477; }
   button[aria-pressed=true] { color: #006998; border-color: currentColor; }
-  .towergo-name { display: block; font-size: 1.7em; }
   p { margin: 9px 0 14px; }
   small, a { color: #006998; font-weight: 600; }
   .towergo-highlights { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
   .towergo-highlights img { aspect-ratio: 1.6; object-fit: cover; margin-bottom: 7px; }
   .towergo-highlights a { text-decoration: none; font-size: 14px; color: inherit; }
   .towergo-highlights a:hover { color: #006998; }
-  span { display: block; color: #526477; font-size: 12px; font-weight: 500; }
+  .towergo-highlights span { display: block; color: #526477; font-size: 12px; font-weight: 500; }
   @media (max-width: 760px) {
     .towergo-demo { grid-template-columns: 100%; gap: 6px; }
     .towergo-highlights { grid-template-columns: 1fr 1fr; }
