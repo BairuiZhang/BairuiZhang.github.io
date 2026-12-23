@@ -179,9 +179,9 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 
 **Conference Participant · Oral Presenter**
 
-- Happy to attend EMNLP in Budapest with **three papers accepted to the Main Conference**.
-- Presented my first-author paper **TokenCliff: Benchmarking Output-Token Budget Sensitivity in Multi-Turn LLM Agents** as an **Oral presentation**.
-- **From Global to Regional Coverage: Hyperspherical Prototype Discovery for Storage-Efficient Multimodal Retrieval** was also selected for an **Oral presentation**.
+- Happy to attend EMNLP in Budapest with three papers accepted to the **Main Conference**.
+- Presented my first-author paper TokenCliff: Benchmarking Output-Token Budget Sensitivity in Multi-Turn LLM Agents as an **Oral** presentation.
+- From Global to Regional Coverage: Hyperspherical Prototype Discovery for Storage-Efficient Multimodal Retrieval was also selected for an **Oral** presentation.
 </div>
 </div>
 
