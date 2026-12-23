@@ -83,9 +83,9 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 
 **Humanoid Robot Delivery**
 
-- Our robot delivers lunch from a second-floor pickup point to a sixth-floor desk.
-- I built the web interface and task planner that turns spoken orders into delivery steps.
-- TowerGo won a poster award for **entrepreneurial potential**.
+- We developed TowerGo to deliver lunch from a second-floor pickup point to a sixth-floor desk.
+- We built a web interface and an embodied agent that turns spoken orders into actions the robot can follow.
+- We won a poster award for **entrepreneurial potential**.
 
 [View project details and demos →](./towergo.html){:target="_self"}
 
