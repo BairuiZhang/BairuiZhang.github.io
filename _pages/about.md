@@ -67,6 +67,11 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
    Weixuan Liu, **Bairui Zhang**, Tao Liu, Juntao Jiang, Yong Liu<br>
    *Sensors*, 24(14):4749, 2024.
 
+# 🤖 Featured Project
+{: #towergo-project }
+
+{% include towergo.html %}
+
 # 🎖 Honors and Awards
 - *2025–2027* · **Postgraduate Studentship** (¥240,000), HKUST(GZ)
 - *2024.02* · **Meritorious Winner** (Top 8% worldwide), Mathematical Contest in Modeling ([MCM/ICM](https://www.comap.com/)) · [Paper](./assets/SubmittedICM.pdf)

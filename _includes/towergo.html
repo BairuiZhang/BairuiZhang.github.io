@@ -1,0 +1,39 @@
+<div id="towergo">
+<div class="towergo-demo">
+<div>
+<video controls playsinline preload="none" poster="assets/towergo/cover.jpg" src="assets/towergo/delivery.mp4" aria-label="TowerGo demo"></video>
+<button aria-pressed="true" data-src="assets/towergo/delivery.mp4">Robot delivery · 1:09</button>
+<button aria-pressed="false" data-src="assets/towergo/planner.mp4">Voice planner · 0:57</button>
+</div>
+<div>
+<small>HKUST(GZ) · RBM 2026</small>
+<strong class="towergo-name">TowerGo</strong>
+<p>How can a robot bring lunch from a second-floor pickup table to a sixth-floor desk?</p>
+<p>I built the web interface and task planner. The agent turns spoken orders into steps the robot can follow, asks about missing details, and checks the plan before reading it back.</p>
+<a href="assets/towergo/image85.png" target="_blank" rel="noopener">🏆 Poster award for entrepreneurial potential</a>
+</div>
+</div>
+<div class="towergo-highlights">
+<a href="assets/towergo/image86.jpg" target="_blank" rel="noopener"><img src="assets/towergo/image86.jpg" alt="Poster exhibition">RBM Poster Exhibition<span>TowerGo · One of three winners in its category</span></a>
+<a href="assets/towergo/image88.jpg" target="_blank" rel="noopener"><img src="assets/towergo/image88.jpg" alt="Humanoid robot racing">Beijing E-Town Humanoid Robot Half Marathon<span>Three RBM teammates represented HKUST(GZ)</span></a>
+<a href="assets/towergo/image91.jpg" target="_blank" rel="noopener"><img src="assets/towergo/image91.jpg" alt="Robot lion dance on stage">Pearl River Spring Festival Gala<span>HKUST(GZ) robot lion dance · Team members</span></a>
+<a href="assets/towergo/image92.jpg" target="_blank" rel="noopener"><img src="assets/towergo/image92.jpg" alt="Robot lion dance on Keep Running">Keep Running · Greater Bay Area<span>HKUST(GZ) robot lion dance · Team members</span></a>
+</div>
+</div>
+<script>
+(function () {
+  const project = document.getElementById('towergo');
+  const video = project.querySelector('video');
+  const buttons = project.querySelectorAll('button');
+  for (const button of buttons) {
+    button.addEventListener('click', function () {
+      if (button.getAttribute('aria-pressed') === 'false') {
+        for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+        video.removeAttribute('poster');
+        video.src = button.dataset.src;
+      }
+      video.play().catch(() => video.focus());
+    });
+  }
+})();
+</script>
