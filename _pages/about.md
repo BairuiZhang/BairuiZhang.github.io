@@ -72,9 +72,13 @@ Hi! Welcome to the homepage of **Bairui (Barry) Zhang**. I am currently an MPhil
 
 <div class="paper-box">
 <div class="paper-box-image">
-<a href="/towergo.html" target="_self">
-<span class="badge">RBM 2026</span>
-<img src="assets/towergo/cover.jpg" alt="TowerGo robot delivering lunch to a desk" width="100%">
+<a href="/towergo.html" target="_self" style="position: relative; display: block">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/towergo/cover.jpg">
+<source type="image/webp" srcset="assets/towergo/delivery-loop.webp">
+<img src="assets/towergo/delivery-loop.gif" alt="TowerGo presses the elevator button, picks up lunch and places it on a desk" width="100%" loading="lazy">
+</picture>
+<span class="badge" style="left: 0; bottom: 1em">RBM 2026</span>
 </a>
 </div>
 <div class="paper-box-text" markdown="1">
